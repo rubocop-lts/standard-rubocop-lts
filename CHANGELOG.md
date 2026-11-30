@@ -22,9 +22,10 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
-- [kc] kettle-jem/prepare: updated 24 project files since the last release:
+- [kc] kettle-jem/prepare: updated 26 project files since the last release:
   - configuration (1)
   - dependencies (23)
+  - other (2)
 
 - [kc] kettle-jem/template: updated 36 project files since the last release:
   - code and tests (1)
