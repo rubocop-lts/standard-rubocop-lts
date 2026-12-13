@@ -49,7 +49,7 @@ else
   require "nomono/bundler"
 end
 
-local_gems = ["yard-fence", "yard-timekeeper", "yard-yaml"]
+local_gems = ["yard-fence", "yard-galtzo", "yard-timekeeper", "yard-yaml"]
 declared_gems = instance_variable_get(:@dependencies).to_a.map(&:name)
 local_gems_to_eval = local_gems - [] - declared_gems
 
@@ -60,5 +60,6 @@ eval_nomono_gems(
   path_env: "GALTZO_FLOSS_DEV",
   vendored_gems_env: "GALTZO_FLOSS_VENDORED_GEMS",
   vendor_gem_dir_env: "GALTZO_FLOSS_VENDOR_GEM_DIR",
-  debug_env: "GALTZO_FLOSS_DEBUG"
+  debug_env: "GALTZO_FLOSS_DEBUG",
+  relative_paths: true
 )
